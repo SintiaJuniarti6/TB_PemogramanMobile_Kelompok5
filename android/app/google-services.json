@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459116977632",
+    "project_id": "tbkelompok-7ea57",
+    "storage_bucket": "tbkelompok-7ea57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459116977632:android:681cc123543edde4be9f85",
+        "android_client_info": {
+          "package_name": "com.example.tb_kelompok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDirmTAlv4LWNuakDNHqp1e4fdWNuatm9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
